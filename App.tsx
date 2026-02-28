@@ -87,7 +87,7 @@ export default function App() {
     <SafeAreaProvider>
       <StatusBar barStyle={isDarkMode ? 'light-content' : 'dark-content'} />
       <View style={styles.container}>
-        <Text style={styles.heading}>ToDo List App</Text>
+        <Text style={styles.heading}>ToDo List App using React native</Text>
         <TextInput placeholder='Enter Task' value={task} onChangeText={(task) => setTask(task)} style={styles.taskInput}/>
         <TouchableOpacity style={styles.btnArea} onPress={handleAddTask}>
           <Text style={styles.btnText}>
